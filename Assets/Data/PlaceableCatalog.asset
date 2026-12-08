@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6edd19b85bf0b3e418572949a692ecb3, type: 3}
+  m_Name: PlaceableCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::PlaceableCatalog
+  entries:
+  - displayName: "\u041F\u0430\u0440\u0442\u0430"
+    prefab: {fileID: 3613212117395105708, guid: 45e2ac2be793eac4ca726defe6ae9a07, type: 3}
+    preview: {fileID: -935688810049378727, guid: 29029cc90a7fdd9408423b4bb50a833f, type: 3}
+  - displayName: "\u0421\u0442\u0456\u043B\u0435\u0446\u044C"
+    prefab: {fileID: 7083666621903139535, guid: eeff148857213ea48b4ee160d4197f33, type: 3}
+    preview: {fileID: -5653578544581608671, guid: 15d7f29f420e7f048ad17a673dd9c3d7, type: 3}
+  - displayName: "\u0428\u0430\u0444\u0430"
+    prefab: {fileID: 3956103180002500754, guid: 88608ec38bb1fd144973f43d1b6a82f8, type: 3}
+    preview: {fileID: 2323946981535198434, guid: dd3bf9ff6183aa74c8032e31f69a6d5e, type: 3}
+  - displayName: "\u0420\u043E\u0441\u043B\u0438\u043D\u0430"
+    prefab: {fileID: 7983894937485367815, guid: 9e60a4344b1db354e96dbfef93f51fdc, type: 3}
+    preview: {fileID: 5062204129798690473, guid: cdf86d89a6ccdd24bb9a1344b8e96391, type: 3}
